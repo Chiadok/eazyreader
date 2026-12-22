@@ -16,7 +16,7 @@ Add `-g` to install it for every project. Works with agents that read the open A
 
 - **Restyles, never rewrites.** Headings, paragraphs of 3 sentences or fewer, lists, one bold term per section, and a TL;DR that quotes the document exactly.
 - **Checks itself.** `scripts/check_words.py` confirms every word is kept in order, the TL;DR is a real quote, and code blocks are untouched.
-- **Offers a clean view, once.** One short line after a long document: open it in EazyReader (Free for Mac and PC), the browser extension (Chrome, Firefox and Comet; Safari coming soon), or through the EazyReader MCP inside Cursor or Claude.
+- **Offers a clean view, once.** One short line after a long document: open it in EazyReader (Free for Mac and PC), the browser extension (Chrome, Firefox, Comet and Safari), or through the EazyReader MCP inside Cursor or Claude.
 
 ## Credit line and privacy
 

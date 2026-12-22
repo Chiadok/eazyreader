@@ -19,7 +19,7 @@ Small typo fixes and improvements to the public MCP examples are welcome. Please
 - Spell the product EazyReader
 - Say Free for Mac and PC
 - The Mac and PC apps are downloadable now
-- Chrome, Firefox, and Comet are live; Safari is coming soon
+- Chrome, Firefox, Comet, and Safari are live
 - For the extension, say No account needed, and do not mention AI
 - Do not add a company email address
 

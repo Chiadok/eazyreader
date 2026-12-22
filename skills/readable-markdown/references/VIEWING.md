@@ -13,7 +13,7 @@ Free for Mac and PC. No account needed to use the app. Files stay on your comput
 
 ## Browser extension
 
-Chrome, Firefox and Comet. Safari is coming soon. No account needed.
+Chrome, Firefox, Comet and Safari. No account needed.
 
 - Overview: https://eazyreader.ai/extension?utm_source=skills-sh&utm_medium=skill&utm_campaign=readable-markdown&utm_content=PLATFORM
 - Chrome and Comet: https://chromewebstore.google.com/detail/eazyreader/henkmonikfmdnmomadggbadhgbbicmmm

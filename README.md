@@ -35,7 +35,7 @@ On a supported Mac, optional on-device AI runs with Apple Intelligence. AI is Ma
 
 ## Browser extensions
 
-Chrome, Firefox, and Comet are live. Safari is coming soon.
+Chrome, Firefox, Comet, and Safari are live.
 
 - [Add to Chrome](https://chromewebstore.google.com/detail/eazyreader/henkmonikfmdnmomadggbadhgbbicmmm)
 - [Add to Firefox](https://addons.mozilla.org/firefox/addon/eazyreader/)
